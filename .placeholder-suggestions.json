@@ -1,0 +1,11 @@
+{
+  "TestergebnisseDialog.tsx": {
+    "vorname": "z. B. Max",
+    "nachname": "z. B. Müller",
+    "testdatum": "Wann war der Test?",
+    "thema": "z. B. Mathematik, Geschichte",
+    "ergebnis": "z. B. 85",
+    "bewertung": "Wähle eine Bewertung",
+    "anmerkungen": "Besondere Beobachtungen, Anpassungen, Lernerfolge..."
+  }
+}

@@ -1,0 +1,1 @@
+- Testergebnisse (testergebnisse): vorname[string/text], nachname[string/text], testdatum[date/date], thema[string/text], ergebnis[number], bewertung[lookup/select], anmerkungen[string/textarea]

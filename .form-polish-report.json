@@ -1,0 +1,10 @@
+{
+  "entities": {
+    "Testergebnisse": {
+      "placeholders_set": 7,
+      "defaults_keys": ["testdatum", "bewertung"],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten einer Schüler-Testerfassung. Keine Berechnung sinnvoll: einziges Number-Feld (ergebnis/Punkte) hat keine Multiplikations-Partner, keine Lookup-Ziele mit Preis-Feldern, kein Datumspaar. Lookup-Standardwert (Befriedigend) und heute als Testdatum sparen dem User zwei Klicks."
+    }
+  }
+}
